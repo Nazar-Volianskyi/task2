@@ -1,6 +1,6 @@
 line1
-line2
-line3
+line2 git 2
+line3 git 2
 line4
 line5
 line6
